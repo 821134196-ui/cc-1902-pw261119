@@ -4,6 +4,8 @@
 !.env.example
 node_modules/
 .venv/
+build/
+plotenv/venv/
 __pycache__/
 .claude/
 .cc-workbench/
